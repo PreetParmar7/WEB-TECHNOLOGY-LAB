@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="login.html">Login</a>
+  <a href="reg.html">Registration</a>
+  <a href="review.html">Reviews</a>
+  <a href="inter.html">Interest Calculator</a>
+  <a href="mul.html">Multiplication Table</a>
+</nav>
+
+<div class="container">
+    <form action="">
+        <h3>Registration Form</h3>
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter a password" required>
+
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male"> Male
+        <input type="radio" id="female" name="gender" value="Female"> Female
+
+        <label for="domain">Preferred Domain:</label>
+        <select name="domain" id="domain">
+            <option value="Python">AI/ML</option>
+            <option value="cloud">AWS/Azure</option>
+            <option value="web">HTML/ReactJS</option>
+            <option value="other">Others</option>
+        </select>
+
+        <label>Year:</label>
+        <input type="checkbox" name="year" value="1st"> 1st Year
+        <input type="checkbox" name="year" value="2nd"> 2nd Year
+        <input type="checkbox" name="year" value="3rd"> 3rd Year
+        <input type="checkbox" name="year" value="4th"> 4th Year
+
+        <label for="eventDate">Event Date:</label>
+        <input type="date" id="eventDate" name="eventDate">
+
+        <div class="wrap">
+            <input type="submit" value="Register">
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
